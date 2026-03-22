@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zad 2 lab3/zad 2 lab3.vcxproj" />
+  <Project Path="zad 5 lab3/zad 5 lab3.vcxproj" />
+  <Project Path="zad1 lab 3/zad1 lab 3.vcxproj" />
+  <Project Path="zad3 lab 3/zad3 lab 3.vcxproj" />
+  <Project Path="zad4 lab3/zad4 lab3.vcxproj" />
+</Solution>
